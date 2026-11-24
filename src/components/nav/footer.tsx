@@ -100,6 +100,18 @@ export function Footer() {
             ))}
           </div>
         </div>
+
+        <div className="mt-16 pt-8 border-t border-border">
+          <p className="text-sm text-text-muted leading-relaxed">
+            🚀{" "}
+            <a
+              href="https://play.google.com/store/apps/details?id=com.studios3000.thunderdome"
+              className="text-text underline hover:text-text-muted transition-colors"
+            >
+              Aeropocalypse Online is on Google Play
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
